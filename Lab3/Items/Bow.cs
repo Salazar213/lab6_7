@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-using Lab3.Combat;
+﻿using Lab3.Combat;
 using Lab3.Core;
 
 namespace Lab3.Items;
@@ -11,6 +7,7 @@ public sealed class Bow : Weapon
 {
     private const int CriticalMultiplier = 2;
 
+    public double CriticalChance => criticalChance;
     private readonly double criticalChance;
 
     public Bow(string code, string name, int basePrice, int damage, double criticalChance)

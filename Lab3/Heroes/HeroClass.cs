@@ -47,16 +47,21 @@ public sealed class HeroClass
     {
         return starterKit(catalog);
     }
+    public double Evasion(int level = 1)
+    {
+        if (this == Ranger) return 0.15;
+        return this == Mage && level >= 3 ? 0.10 : 0;
+    }
+    public int Barrier(int level = 1)
+    {
+        if (this == Mage) return 30;
+        if (this == Warrior && level >= 3) return 20;
+        return this == Ranger && level >= 5 ? 15 : 0;
+    }
     public DamageHandler CreateDefense(Armor armor, int level)
     {
-        double evasion = this == Ranger ? 0.15 : 0;
-        int barrier = this == Mage ? 30 : 0;
-        if (this == Warrior && level >= 3)
-            barrier = 20;
-        else if (this == Ranger && level >= 5)
-            barrier = 15;
-        else if (this == Mage && level >= 3)
-            evasion = 0.10;
+        double evasion = Evasion(level);
+        int barrier = Barrier(level);
         DamageHandler armorHandler = new ArmorHandler(armor.Defense), first = armorHandler;
         if (evasion > 0)
         {

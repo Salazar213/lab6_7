@@ -1,4 +1,5 @@
 ﻿using Lab3.Camp;
+using Lab3.Core;
 using Lab3.Combat;
 using Lab3.Heroes;
 using Lab3.Items;
@@ -20,6 +21,9 @@ public sealed class GameFacade
     public IReadOnlyList<ITactic> Tactics { get; } =
         [new BalancedTactic(), new AggressiveTactic(), new CautiousTactic()];
     public GameFacade(string saveFile)
+        : this(catalog => new CachingHeroRepository(new FileHeroRepository(saveFile, catalog))) { }
+
+    public GameFacade(Func<ItemCatalog, IHeroRepository> createRepository)
     {
         registry = new LocationRegistry(
             [new Forest(catalog), new HauntedManor(catalog), new Crypt(catalog), new DragonLair(catalog)]);
@@ -27,7 +31,7 @@ public sealed class GameFacade
             DefaultCatalog.IronSword, DefaultCatalog.ElvenBow, DefaultCatalog.EmberStaff,
             DefaultCatalog.Chainmail, DefaultCatalog.PlateArmor
         ]);
-        heroes = new CachingHeroRepository(new FileHeroRepository(saveFile, catalog));
+        heroes = createRepository(catalog);
         var achievements = new AchievementTracker();
         events.Subscribe(GameEventType.Victory, achievements);
         events.Subscribe(GameEventType.LevelUp, achievements);
@@ -43,16 +47,16 @@ public sealed class GameFacade
     public IReadOnlyList<Location> Locations => registry.All;
     public Location GetLocation(string code) => registry.Get(code);
     public ITactic GetTactic(string code) => Tactics.FirstOrDefault(t => t.Code == code) ??
-                                             throw new ArgumentException("Неизвестная тактика: " + code);
+                                             throw new UnknownCodeException("Тактика", code);
     public IReadOnlyList<Item> Showcase => merchant.Showcase;
     public int GetSellPrice(Item item) => merchant.GetSellPrice(item);
     public IReadOnlyList<Hero> Heroes => heroes.FindAll();
     public Hero GetHero(string name) => heroes.FindByName(name) ??
-                                        throw new ArgumentException("Героя с именем " + name + " нет");
+                                        throw new HeroNotFoundException("Героя с именем " + name + " нет");
     public Hero CreateHero(string name, string code)
     {
         if (heroes.FindByName(name) is not null)
-            throw new ArgumentException("Герой с именем " + name + " уже есть");
+            throw new HeroNameTakenException("Герой с именем " + name + " уже есть");
         var heroClass = HeroClass.ByCode(code);
         var hero = new Hero.Builder()
                        .SetName(name)

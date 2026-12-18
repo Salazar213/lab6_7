@@ -1,0 +1,530 @@
+[
+  {
+    "name": "Merlin",
+    "heroClass": "mage",
+    "level": 1,
+    "experience": 0,
+    "gold": 50,
+    "weapon": {
+      "code": "apprentice-staff",
+      "enchantments": []
+    },
+    "armor": {
+      "code": "linen-robe",
+      "enchantments": []
+    },
+    "inventory": [],
+    "achievements": []
+  },
+  {
+    "name": "AAAA",
+    "heroClass": "warrior",
+    "level": 40,
+    "experience": 1232,
+    "gold": 44714,
+    "weapon": {
+      "code": "hunting-bow",
+      "enchantments": [
+        "fiery"
+      ]
+    },
+    "armor": {
+      "code": "dragonscale-armor",
+      "enchantments": [
+        "warding"
+      ]
+    },
+    "inventory": [
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "sturdy"
+        ]
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": [
+          "fiery"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "sturdy"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": [
+          "sharp"
+        ]
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "plate-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "warding"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": [
+          "sharp"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "warding"
+        ]
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "sturdy"
+        ]
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": [
+          "fiery"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "warding"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "warding"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": [
+          "sharp"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "knight-blade",
+        "enchantments": []
+      },
+      {
+        "code": "crypt-mail",
+        "enchantments": []
+      },
+      {
+        "code": "knight-blade",
+        "enchantments": []
+      },
+      {
+        "code": "knight-blade",
+        "enchantments": []
+      },
+      {
+        "code": "bone-bow",
+        "enchantments": []
+      },
+      {
+        "code": "bone-bow",
+        "enchantments": [
+          "sharp"
+        ]
+      },
+      {
+        "code": "necromancer-staff",
+        "enchantments": []
+      },
+      {
+        "code": "knight-blade",
+        "enchantments": []
+      },
+      {
+        "code": "bone-bow",
+        "enchantments": []
+      },
+      {
+        "code": "knight-blade",
+        "enchantments": []
+      },
+      {
+        "code": "bone-bow",
+        "enchantments": [
+          "fiery"
+        ]
+      },
+      {
+        "code": "knight-blade",
+        "enchantments": []
+      },
+      {
+        "code": "bone-bow",
+        "enchantments": []
+      },
+      {
+        "code": "bone-bow",
+        "enchantments": [
+          "fiery"
+        ]
+      },
+      {
+        "code": "crypt-mail",
+        "enchantments": []
+      },
+      {
+        "code": "bone-bow",
+        "enchantments": [
+          "fiery"
+        ]
+      },
+      {
+        "code": "necromancer-staff",
+        "enchantments": []
+      },
+      {
+        "code": "necromancer-staff",
+        "enchantments": []
+      },
+      {
+        "code": "iron-sword",
+        "enchantments": []
+      },
+      {
+        "code": "iron-sword",
+        "enchantments": [
+          "sharp"
+        ]
+      },
+      {
+        "code": "ember-staff",
+        "enchantments": []
+      },
+      {
+        "code": "elven-bow",
+        "enchantments": []
+      },
+      {
+        "code": "elven-bow",
+        "enchantments": []
+      },
+      {
+        "code": "iron-sword",
+        "enchantments": []
+      },
+      {
+        "code": "ember-staff",
+        "enchantments": []
+      },
+      {
+        "code": "iron-sword",
+        "enchantments": []
+      },
+      {
+        "code": "ember-staff",
+        "enchantments": []
+      },
+      {
+        "code": "ember-staff",
+        "enchantments": []
+      },
+      {
+        "code": "elven-bow",
+        "enchantments": []
+      },
+      {
+        "code": "ember-staff",
+        "enchantments": [
+          "fiery"
+        ]
+      },
+      {
+        "code": "necromancer-staff",
+        "enchantments": []
+      },
+      {
+        "code": "knight-blade",
+        "enchantments": []
+      },
+      {
+        "code": "bone-bow",
+        "enchantments": [
+          "sharp"
+        ]
+      },
+      {
+        "code": "crypt-mail",
+        "enchantments": []
+      },
+      {
+        "code": "knight-blade",
+        "enchantments": []
+      },
+      {
+        "code": "necromancer-staff",
+        "enchantments": []
+      },
+      {
+        "code": "crypt-mail",
+        "enchantments": [
+          "sturdy"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "sturdy"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "sturdy"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": [
+          "sharp"
+        ]
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "sturdy"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": []
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": []
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "sturdy"
+        ]
+      },
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "warding"
+        ]
+      }
+    ],
+    "achievements": [
+      "first-blood",
+      "lucky",
+      "veteran",
+      "dragon-slayer"
+    ]
+  }
+]

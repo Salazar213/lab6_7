@@ -155,6 +155,7 @@ public sealed class Hero : ICombatant
 
     public HeroClass HeroClass { get; }
 
+    public int LevelDamageBonus => (Level - 1) * DamagePerLevel;
     public int Level { get; private set; }
 
     public int Experience { get; private set; }
@@ -178,7 +179,7 @@ public sealed class Hero : ICombatant
     public Hit RollDamage()
     {
         Hit hit = Weapon.RollDamage();
-        return hit with { Damage = hit.Damage + (Level - 1) * DamagePerLevel };
+        return hit with { Damage = hit.Damage + LevelDamageBonus };
     }
 
     public Damage ReceiveHit(int amount)
@@ -222,7 +223,7 @@ public sealed class Hero : ICombatant
     {
         if (amount > Gold)
         {
-            throw new InvalidOperationException($"Не хватает золота: нужно {amount}, есть {Gold}");
+            throw new Lab3.Core.InsufficientGoldException($"Не хватает золота: нужно {amount}, есть {Gold}");
         }
 
         Gold -= amount;

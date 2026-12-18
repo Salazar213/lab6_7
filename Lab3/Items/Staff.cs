@@ -1,12 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-using Lab3.Combat;
+﻿using Lab3.Combat;
 using Lab3.Core;
 
 namespace Lab3.Items;
 
+// урон посоха непредсказуем: он может быть как больше, так и меньше базового
 public sealed class Staff : Weapon
 {
     private readonly double scatter;
@@ -25,9 +22,9 @@ public sealed class Staff : Weapon
 
     public override string Description => $"урон {MinDamage}-{MaxDamage}";
 
-    private int MinDamage => (int)Math.Round(Damage * (1 - scatter), MidpointRounding.AwayFromZero);
+    public int MinDamage => (int)Math.Round(Damage * (1 - scatter), MidpointRounding.AwayFromZero);
 
-    private int MaxDamage => (int)Math.Round(Damage * (1 + scatter), MidpointRounding.AwayFromZero);
+    public int MaxDamage => (int)Math.Round(Damage * (1 + scatter), MidpointRounding.AwayFromZero);
 
     public override Hit RollDamage()
     {

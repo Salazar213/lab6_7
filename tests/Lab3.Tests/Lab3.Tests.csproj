@@ -22,6 +22,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\Lab3\Lab3.csproj" />
+	<ProjectReference Include="..\..\lab6\Lab6.csproj" />
   </ItemGroup>
 
 </Project>
